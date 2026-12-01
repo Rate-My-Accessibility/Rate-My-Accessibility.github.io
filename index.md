@@ -44,6 +44,7 @@ Here's a quick introduction to the pages and how to get started with Rate My Acc
 Landing Page: What you'll see upon opening the webpage:
 
 <img src="docs/landingPageM2.png">
+<img src="docs/uhm-rma-landing2.png">
 
 Users are only allowed view the campus map and view past reviews if they have registered an account using their UH email.
 
@@ -74,13 +75,13 @@ An example of a Contact Us page that will lead you to a way to contact the admin
 <img src="docs/contactUsPageM2.png">
 
 You can add reviews by selecting a location on the map and rate its features as well as provide a short written description.
-Example of what a review on an elevator might look like:
+Here is what it looks like when you select a location on the map:
 
-<img src="docs/example-review-mockup.png">
+<img src="docs/uhm-rma-mapExample.png">
 
 This is an example of what the add Review form will look like:
 
-<img src="docs/addReviewExample.png">
+<img src="docs/uhm-rma-addReviewExample.png">
 
 You can also browse all your reviews:
 
