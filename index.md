@@ -49,31 +49,32 @@ Users are only allowed view the campus map and view past reviews if they have re
 
 <h3>Account Creation Process</h3>
 
-<img src="docs/uhm-rma_codeSentExample.png">
-
-You will be prompted to input a verification code that you will receive in roughly 5 minutes to finalize the account creation process.
-Here is what the verification code email looks like:
-
 <img src="docs/signUpPageM2.png">
 
-This is the main homepage. You can add a review, browse all reviews, view the campus map, and view your user profile:
+You will be prompted to input a verification code that you will receive in roughly 5 seconds to finalize the account creation process.
+Here is what the verification code email looks like:
 
-<img src="docs/HomepageExample.png">
+<img src="docs/uhm-rma_verificationEmailExample.png">
 
-You can browse elevators on the list page to view their AccessScore values, see representative images, and later open their individual pages to add reviews.
+You will be able to change your password whenever you want or if you happen to forget your password:
 
-<img src="docs/elevatorlistpage.png">
+<img src="docs/changePasswordPageM2.png">
+<img src="docs/forgotPasswordPageM2.png">
+
+You can browse elevators on the list page to view their AccessScore values, see representative images, and later open their individual pages to add reviews:
+
+<img src="docs/accessFeaturesPageM2.png">
 
 You can add reviews by selecting a location on the map and rate its features as well as provide a short written description.
 Example of what a review on an elevator might look like:
 
 <img src="docs/example-review-mockup.png">
 
-This is an example of what the add Review form will look like
+This is an example of what the add Review form will look like:
 
 <img src="docs/addReviewExample.png">
 
-You can also browse all your reviews
+You can also browse all your reviews:
 
 <img src="docs/listReviewExample.png">
 
