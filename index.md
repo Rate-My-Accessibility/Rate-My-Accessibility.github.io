@@ -43,7 +43,7 @@ Here's a quick introduction to the pages and how to get started with Rate My Acc
 
 Landing Page: What you'll see upon opening the webpage:
 
-<img src="docs/LandingPageExample.png">
+<img src="docs/landingPageM2.png">
 
 Users are only allowed view the campus map and view past reviews if they have registered an account using their UH email.
 
@@ -54,7 +54,7 @@ Users are only allowed view the campus map and view past reviews if they have re
 You will be prompted to input a verification code that you will receive in roughly 5 minutes to finalize the account creation process.
 Here is what the verification code email looks like:
 
-<img src="docs/uhm-rma_verificationEmailExample.png">
+<img src="docs/signUpPageM2.png">
 
 This is the main homepage. You can add a review, browse all reviews, view the campus map, and view your user profile:
 
