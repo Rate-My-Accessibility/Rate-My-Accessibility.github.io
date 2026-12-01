@@ -65,6 +65,14 @@ You can browse elevators on the list page to view their AccessScore values, see 
 
 <img src="docs/accessFeaturesPageM2.png">
 
+An example of a About Us page that explains why we chose this project and what we plan to do:
+
+<img src="docs/aboutUsPageM2.png">
+
+An example of a Contact Us page that will lead you to a way to contact the admins of the website:
+
+<img src="docs/contactUsPageM2.png">
+
 You can add reviews by selecting a location on the map and rate its features as well as provide a short written description.
 Example of what a review on an elevator might look like:
 
@@ -80,7 +88,7 @@ You can also browse all your reviews:
 
 <h3>Adding Suggestions</h3>
 
-A user can suggest a new accessibility feature, and it can be reviewed by an admin.
+You can suggest a new accessibility feature, and it can be reviewed by an admin:
 
 <img src="docs/AddSuggestionPageExample.png">
 
