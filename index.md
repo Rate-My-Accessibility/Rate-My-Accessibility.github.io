@@ -24,9 +24,9 @@ Here are our current project links to the repository and various documentation:
 
 <h1 align="center">Team Contract</h1>
 
-The team contract guarantees than everyone does their fair share of work.
+The team contract ensures than everyone does their fair share of work throughout the project.
 
-[Read our signed team contract](https://docs.google.com/document/d/1PwLfdrM0iN4LY57Lhffm3X8wBJvDrR92dHVqINEadZ0/edit?usp=sharing).
+[Our signed team contract](https://docs.google.com/document/d/1PwLfdrM0iN4LY57Lhffm3X8wBJvDrR92dHVqINEadZ0/edit?usp=sharing).
 
 <hr>
 
@@ -39,14 +39,21 @@ Custom domain at [uhm-rma.com](https://www.uhm-rma.com)
 <hr>
 
 <h1 align="center">User Guide</h1>
-Here's a quick introduction to the pages and how to get started with Rate My Accessibility.
+Here's a quick introduction to the various pages you'll see on the website and how to get started with using Rate My Accessibility.
 
-Landing Page: What you'll see upon opening the webpage:
+
+<strong>Landing Page:</strong> Upon opening the webpage, the user will be met with a landing page that currently looks like this:
 
 <img src="docs/landingPageM2.png">
 <img src="docs/uhm-rma-landing2.png">
 
-Users are only allowed view the campus map and view past reviews if they have registered an account using their UH email.
+A dedicated NavBar includes links to an About Us and Contact Us page, a Browse Reviews link that provides non-signed-in users to browse reviews on different accessibility features, and a dedicated sign-in/sign-up button. 
+
+As the User scrolls through the landing page, there is a carousel that briefly explains how the website works, several advertising banners, and a testimonies carousel. 
+
+The footer allows the user to navigate the privacy, terms and conditions, and accessibility pages. 
+
+Users are only allowed to view the campus map, view past reviews, and create a personal review if they have registered an account using their UH email.
 
 <h3>Account Creation Process</h3>
 
