@@ -55,21 +55,24 @@ The footer allows the user to navigate the privacy, terms and conditions, and ac
 
 Users are only allowed to view the campus map, view past reviews, and create a personal review if they have registered an account using their UH email.
 
+
 <h3>Account Creation Process</h3>
 
 <img src="docs/signUpPageM2.png">
 
-You will be prompted to input a verification code that you will receive in roughly 5 seconds to finalize the account creation process.
+Upon signing up with a verified school email and appropriate password at least 6 characters long, you will be prompted to also input a verification code that you will receive via email in roughly 5 seconds. This finalizes the account creation process. Password accessibility includes an eye icon that allows the user to view what they have entered in the password textbox. 
 Here is what the verification code email looks like:
 
 <img src="docs/uhm-rma_verificationEmailExample.png">
 
-You will be able to change your password whenever you want or if you happen to forget your password:
+You will be able to change your password after initial account creation:
 
 <img src="docs/changePasswordPageM2.png">
 <img src="docs/forgotPasswordPageM2.png">
 
-You can browse elevators on the list page to view their AccessScore values, see representative images, and later open their individual pages to add reviews:
+<h1 align="center">Browse Reviews Page</h1>
+
+On the browse reviews page, the user is able to browse all accessibility features on the current list page to view their AccessScore values, see representative images, and open their individual pages to add personal reviews. The page includes a filtering component that filters accessibility features by location and type. 
 
 <img src="docs/accessFeaturesPageM2.png">
 
