@@ -76,16 +76,15 @@ On the browse reviews page, the user is able to browse all accessibility feature
 
 <img src="docs/accessFeaturesPageM2.png">
 
-An example of a About Us page that explains why we chose this project and what we plan to do:
+An example of a About Us page that explains why our team's mission, motivation, and future plans: 
 
 <img src="docs/aboutUsPageM2.png">
 
-An example of a Contact Us page that will lead you to a way to contact the admins of the website:
+An example of a Contact Us page that will give the user a way to contact the current administrators of the website:
 
 <img src="docs/contactUsPageM2.png">
 
-You can add reviews by selecting a location on the map and rate its features as well as provide a short written description.
-Here is what it looks like when you select a location on the map:
+The dedicated accessibility map allows users to search directly for a accessibility feature and add a review. By selecting a location icon on the map, a sidebar will appear, providing the necessary guidance to interact with the review component.
 
 <img src="docs/uhm-rma-mapExample.png">
 
