@@ -1,6 +1,17 @@
+<h1>Table of Contents</h1>
+
+<ul>
+  <li><a href="#overview">Overview</a></li>
+  <li><a href="#userGuide">User Guide</a></li>
+  <li><a href="#overview">Community Feedback</a></li>
+  <li><a href="#overview">Developer Guide</a></li>
+  <li><a href="#overview">Development History</a></li>
+  <li><a href="#overview">Contact Us</a></li>
+</ul>
 
 
-<h1 align="center">Overview</h1>
+
+<h1 id ="overview" align="center">Overview</h1>
 
 Accessibility is an important part of creating an inclusive and welcoming environment for everyone at the University of Hawaiʻi campuses. Features such as elevators, wheelchair ramps, accessible parking spaces, and pathways help students, faculty, and visitors navigate campus safely and comfortably. However, not all accessibility features are easy to locate, and their conditions may vary across campus. Some may be difficult to use, poorly maintained, or not widely known, making it challenging for individuals to find accessible routes and facilities.
 
@@ -45,7 +56,7 @@ Custom domain at [uhm-rma.com](https://www.uhm-rma.com)
 
 <hr>
 
-<h1 align="center">User Guide</h1>
+<h1 id="userGuide" align="center">User Guide</h1>
 
 Here's a quick introduction to the various pages you'll see on the website and how to get started with using the Rate My Accessibility application.
 
@@ -112,13 +123,13 @@ You can suggest a new accessibility feature, and it can be reviewed by an admin:
 
 <hr>
 
-<h1 align="center">Community Feedback</h1>
+<h1 id ="communityFeedback" align="center">Community Feedback</h1>
 
 User feedback is gladly appreciated! You can fill out a survey linked below for any comments or suggestions and general performance questions. Furthermore, our contact page on the application itself has an email address if you want to contact us directly. 
 [Rate My Accessibility Survey](https://forms.gle/L2ZAySJ9PkaoMnmc7) 
 
 <hr>
-<h1 align="center">Developer Guide</h1>
+<h1 id="developerGuide" align="center">Developer Guide</h1>
 Developers can run the application locally following these steps: 
 
 First, install [npm](https://www.npmjs.com/) to download and install the needed Javascript code packages and dependencies. 
@@ -133,9 +144,9 @@ Second, create a .env file, which should contain:
 
 
 <hr>
-<h1 align="center">Development History</h1>
+<h1 id="developmentHistory" align="center">Development History</h1>
 <hr>
-<h1 align="center">Contact Us</h1>
+<h1 id="contactUs" align="center">Contact Us</h1>
 <hr>
 <h1 align="center">Milestones</h1>
 
