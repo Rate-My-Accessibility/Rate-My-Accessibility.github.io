@@ -6,6 +6,13 @@ Accessibility is an important part of creating an inclusive and welcoming enviro
 
 Our project aims to address these issues by creating an interactive accessibility rating map that allows students and other campus members to locate, review, and rate accessibility features throughout the UH campuses. By sharing their experiences, users can help others identify reliable accessibility options while also highlighting areas that need improvement. Through community participation, this map will provide useful information about campus accessibility and encourage improvements that make UH campuses more accessible and inclusive for everyone.
 
+In summary, Rate My Accessibility is an application that allows users to: 
+<ul>
+  <li>Register an account using a verified UH System email address.</li>
+  <li>Browse other user reviews of accessibility features across the UH Manoa Campus.</li>
+  <li>Add a personal review on one or more accessibility features.</li>
+</ul>
+
 <hr>
 
 <h1 align="center">Project Links</h1>
@@ -39,7 +46,8 @@ Custom domain at [uhm-rma.com](https://www.uhm-rma.com)
 <hr>
 
 <h1 align="center">User Guide</h1>
-Here's a quick introduction to the various pages you'll see on the website and how to get started with using Rate My Accessibility.
+
+Here's a quick introduction to the various pages you'll see on the website and how to get started with using the Rate My Accessibility application.
 
 
 <strong>Landing Page:</strong> Upon opening the webpage, the user will be met with a landing page that currently looks like this:
@@ -47,20 +55,20 @@ Here's a quick introduction to the various pages you'll see on the website and h
 <img src="docs/landingPageM2.png">
 <img src="docs/uhm-rma-landing2.png">
 
-A dedicated NavBar includes links to an About Us and Contact Us page, a Browse Reviews link that provides non-signed-in users to browse reviews on different accessibility features, and a dedicated sign-in/sign-up button. 
+A dedicated navigation bar includes links to an About Us and Contact Us page, a Browse Reviews link that provides non-signed-in and/or unregistered users to freely browse reviews on different accessibility features, and a dedicated sign-in and sign-up button. 
 
-As the User scrolls through the landing page, there is a carousel that briefly explains how the website works, several advertising banners, and a testimonies carousel. 
+As the user scrolls through the landing page, there is a carousel that briefly explains how the website works, several advertising banners, and a testimonies carousel. 
 
 The footer allows the user to navigate the privacy, terms and conditions, and accessibility pages. 
 
-Users are only allowed to view the campus map, view past reviews, and create a personal review if they have registered an account using their UH email.
+Users are only allowed to view the campus map and create a personal review if they have registered an account using a verified UH email.
 
 
 <h3>Account Creation Process</h3>
 
 <img src="docs/signUpPageM2.png">
 
-Upon signing up with a verified school email and appropriate password at least 6 characters long, you will be prompted to also input a verification code that you will receive via email in roughly 5 seconds. This finalizes the account creation process. Password accessibility includes an eye icon that allows the user to view what they have entered in the password textbox. 
+<strong>Register Page: </strong>Upon signing up with a verified school email and appropriate password at least 6 characters long, you will be prompted to also input a verification code that you will receive via email in roughly 5 seconds. This finalizes the account creation process. Password accessibility includes an eye icon that allows the user to view what they have entered in the password textbox. 
 Here is what the verification code email looks like:
 
 <img src="docs/uhm-rma_verificationEmailExample.png">
@@ -104,6 +112,17 @@ You can suggest a new accessibility feature, and it can be reviewed by an admin:
 
 <hr>
 
+<h1 align="center">Community Feedback</h1>
+
+User feedback is gladly appreciated! You can fill out a survey linked below for any comments or suggestions and general performance questions. Furthermore, our contact page on the application itself has an email address if you want to contact us directly. 
+
+<hr>
+<h1 align="center">Developer Guide</h1>
+<hr>
+<h1 align="center">Development History</h1>
+<hr>
+<h1 align="center">Contact Us</h1>
+<hr>
 <h1 align="center">Milestones</h1>
 
 [Milestone 1 Project Page](https://github.com/orgs/Rate-My-Accessibility/projects/1)
