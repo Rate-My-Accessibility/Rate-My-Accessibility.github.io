@@ -115,9 +115,51 @@ You can suggest a new accessibility feature, and it can be reviewed by an admin:
 <h1 align="center">Community Feedback</h1>
 
 User feedback is gladly appreciated! You can fill out a survey linked below for any comments or suggestions and general performance questions. Furthermore, our contact page on the application itself has an email address if you want to contact us directly. 
+[Rate My Accessibility Survey](https://forms.gle/L2ZAySJ9PkaoMnmc7) 
 
 <hr>
 <h1 align="center">Developer Guide</h1>
+Developers can run the application locally following these steps: 
+
+First, install [npm](https://www.npmjs.com/) to download and install the needed Javascript code packages and dependencies. 
+
+```js
+$ npm install
+```
+
+Second, create a .env file, which should contain:
+
+```js
+# Environment variables declared in this file are NOT automatically loaded by Prisma.
+# Please add `import "dotenv/config";` to your `prisma.config.ts` file, or use the Prisma CLI with Bun
+# to load environment variables from .env files: https://pris.ly/prisma-config-env-vars.
+
+# Prisma supports the native connection string format for PostgreSQL, MySQL, SQLite, SQL Server, MongoDB and CockroachDB.
+# See the documentation for all the connection string options: https://pris.ly/d/connection-strings
+
+DATABASE_URL="postgresql://postgres:[password]@localhost:5432/[db_name]?schema=public"
+
+# Auth Secret
+AUTH_SECRET=Xmtn263YTsiFyQufW7V5YmfYGa3pZMsc
+AUTH_URL=http://localhost:3000 # Base URL of your app
+
+RESEND_API_KEY=re_h4G7LpAP_GB8PtuYJj29HWagQw8k1GJXM
+
+RESEND_FROM="UHM RateMyAccess <noreply@uhm-rma.com>"
+EMAIL_CODE_SECRET=d7f37324c208c9ab999b1312d6a72974bd695aa4d387565ce6a60426af5af6a5
+APP_URL=http://localhost:3000
+
+NEXT_PUBLIC_SUPABASE_URL=https://kwyekgebbvwdakzyfjau.supabase.co/
+SUPABASE_SECRET_KEY=sb_secret_vCjQ6ayWlcaS7vS60fEY4w_3aJ-BYq6
+
+
+DATABASE_URL="postgres://f58787db625c196318d6532ba575618b06da332624d370fa33ad42cda0dda918:sk_tlciOD0eh7omj1_weZekM@db.prisma.io:5432/postgres?sslmode=require"
+DATABASE_URL_POOLED="postgres://f58787db625c196318d6532ba575618b06da332624d370fa33ad42cda0dda918:sk_tlciOD0eh7omj1_weZekM@pooled.db.prisma.io:5432/postgres?sslmode=require"
+POSTGRES_URL="postgres://f58787db625c196318d6532ba575618b06da332624d370fa33ad42cda0dda918:sk_tlciOD0eh7omj1_weZekM@db.prisma.io:5432/postgres?sslmode=require"
+PRISMA_DATABASE_URL="postgres://f58787db625c196318d6532ba575618b06da332624d370fa33ad42cda0dda918:sk_tlciOD0eh7omj1_weZekM@db.prisma.io:5432/postgres?sslmode=require"
+```
+
+
 <hr>
 <h1 align="center">Development History</h1>
 <hr>
