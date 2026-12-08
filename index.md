@@ -3,10 +3,10 @@
 <ul>
   <li><a href="#overview">Overview</a></li>
   <li><a href="#userGuide">User Guide</a></li>
-  <li><a href="#overview">Community Feedback</a></li>
-  <li><a href="#overview">Developer Guide</a></li>
-  <li><a href="#overview">Development History</a></li>
-  <li><a href="#overview">Contact Us</a></li>
+  <li><a href="#communityFeedback">Community Feedback</a></li>
+  <li><a href="#developerGuide">Developer Guide</a></li>
+  <li><a href="#developmentHistory">Development History</a></li>
+  <li><a href="#contactUs">Contact Us</a></li>
 </ul>
 
 
