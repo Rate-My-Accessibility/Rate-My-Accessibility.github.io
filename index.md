@@ -2,6 +2,9 @@
 
 <ul>
   <li><a href="#overview">Overview</a></li>
+  <li><a href="#projectLinks">Project Links</a></li>
+  <li><a href="#teamContract">Team Contract</a></li>
+  <li><a href="#deployment">Deployment</a></li>
   <li><a href="#userGuide">User Guide</a></li>
   <li><a href="#communityFeedback">Community Feedback</a></li>
   <li><a href="#developerGuide">Developer Guide</a></li>
@@ -26,7 +29,7 @@ In summary, Rate My Accessibility is an application that allows users to:
 
 <hr>
 
-<h1 align="center">Project Links</h1>
+<h1 id="projectLinks" align="center">Project Links</h1>
 
 Here are our current project links to the repository and various documentation:
 
@@ -40,7 +43,7 @@ Here are our current project links to the repository and various documentation:
 
 <hr>
 
-<h1 align="center">Team Contract</h1>
+<h1 id="teamContract" align="center">Team Contract</h1>
 
 The team contract ensures than everyone does their fair share of work throughout the project.
 
@@ -48,7 +51,7 @@ The team contract ensures than everyone does their fair share of work throughout
 
 <hr>
 
-<h1 align="center">Deployment</h1>
+<h1 id="deployment"align="center">Deployment</h1>
 
 [Vercel Deployment](https://rate-my-accessibility-application.vercel.app)
 
@@ -60,8 +63,8 @@ Custom domain at [uhm-rma.com](https://www.uhm-rma.com)
 
 Here's a quick introduction to the various pages you'll see on the website and how to get started with using the Rate My Accessibility application.
 
-
-<strong>Landing Page:</strong> Upon opening the webpage, the user will be met with a landing page that currently looks like this:
+<h3>Landing Page</h3>
+Upon opening the webpage, the user will be met with a landing page that currently looks like this:
 
 <img src="docs/landingPageM2.png">
 <img src="docs/uhm-rma-landing2.png">
@@ -75,7 +78,7 @@ The footer allows the user to navigate the privacy, terms and conditions, and ac
 Users are only allowed to view the campus map and create a personal review if they have registered an account using a verified UH email.
 
 
-<h3>Account Creation Process</h3>
+<h3>Account Creation Process (Sign-in/Sign-up Pages)</h3>
 
 <img src="docs/signUpPageM2.png">
 
@@ -89,7 +92,7 @@ You will be able to change your password after initial account creation:
 <img src="docs/changePasswordPageM2.png">
 <img src="docs/forgotPasswordPageM2.png">
 
-<h1 align="center">Browse Reviews Page</h1>
+<h3>Index Pages (Browse Reviews)</h3>
 
 On the browse reviews page, the user is able to browse all accessibility features on the current list page to view their AccessScore values, see representative images, and open their individual pages to add personal reviews. The page includes a filtering component that filters accessibility features by location and type. 
 
@@ -103,6 +106,8 @@ An example of a Contact Us page that will give the user a way to contact the cur
 
 <img src="docs/contactUsPageM2.png">
 
+<h3>Map Page</h3>
+
 The dedicated accessibility map allows users to search directly for a accessibility feature and add a review. By selecting a location icon on the map, a sidebar will appear, providing the necessary guidance to interact with the review component.
 
 <img src="docs/uhm-rma-mapExample.png">
@@ -115,7 +120,7 @@ You can also browse all your reviews:
 
 <img src="docs/listReviews.png">
 
-<h3>Adding Suggestions</h3>
+<h3>Adding Suggestions Page</h3>
 
 You can suggest a new accessibility feature, and it can be reviewed by an admin:
 
