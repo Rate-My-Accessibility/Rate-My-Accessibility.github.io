@@ -130,28 +130,38 @@ $ npm install
 
 5. Run the database migrations with:
 ```
-npx prisma migrate dev
+$ npx prisma migrate dev
 ```
 6. Generate the Prisma client using:
 ```
-npx prisma generate
+$ npx prisma generate
 ```
 7. Seed the database:
 ```
-npm run seed
+$ npm run seed
 ```
 8. Finally, start the development server:
 ```
-npm run dev
+$ npm run dev
 ```
 
 If all goes according to plan, the app will be running locally at: http://localhost:3000
 
-
-
-
 <hr>
+
 <h1 id="developmentHistory" align="center">Development History</h1>
+
+Throughout development, our team created milestones for each development phase in order for us follow through on tasks and create a streamlined project. 
+
+<h3>Milestones</h3>
+
+[Milestone 1 Project Page](https://github.com/orgs/Rate-My-Accessibility/projects/1)
+
+[Milestone 2 Project Page](https://github.com/orgs/Rate-My-Accessibility/projects/3/views/1)
+
+[Milestone 3 Project Page](https://github.com/orgs/Rate-My-Accessibility/projects/5/views/1)
+
+[![Rate My Accessibility CI](https://github.com/Rate-My-Accessibility/Rate-My-Accessibility-Application/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Rate-My-Accessibility/Rate-My-Accessibility-Application/actions/workflows/ci.yml)
 
 <h3>Project Links</h3>
 
@@ -177,16 +187,6 @@ The team contract ensures than everyone does their fair share of work throughout
 [Vercel Deployment](https://rate-my-accessibility-application.vercel.app)
 
 Custom domain at [uhm-rma.com](https://www.uhm-rma.com)
-
-<h3>Milestones</h3>
-
-[Milestone 1 Project Page](https://github.com/orgs/Rate-My-Accessibility/projects/1)
-
-[Milestone 2 Project Page](https://github.com/orgs/Rate-My-Accessibility/projects/3/views/1)
-
-[Milestone 3 Project Page](https://github.com/orgs/Rate-My-Accessibility/projects/5/views/1)
-
-[![Rate My Accessibility CI](https://github.com/Rate-My-Accessibility/Rate-My-Accessibility-Application/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Rate-My-Accessibility/Rate-My-Accessibility-Application/actions/workflows/ci.yml)
 
 
 <h1 id="contactUs" align="center">Contact Us</h1>
