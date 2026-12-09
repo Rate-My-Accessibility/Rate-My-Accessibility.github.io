@@ -107,16 +107,15 @@ During the development of Rate My Accessibility, our team collected feedback fro
 
 <h3>Positive Feedback</h3>
 
-[Summarize positive feedback received from users.]
+[Feedback coming soon]
 
 <h3>Suggestions for Improvement</h3>
 
-[Describe suggestions and issues identified by users.]
+[Feedback coming soon]
 
 <h3>Changes Based on Feedback</h3>
 
-[Explain how the development team addressed
-the feedback received.]
+[Currently nothing to display]
 
 <h3>Feedback Survey</h3>
 
@@ -124,7 +123,9 @@ User feedback is gladly appreciated and helps us immensely! You can fill out a s
 [Rate My Accessibility Survey](https://forms.gle/L2ZAySJ9PkaoMnmc7) 
 
 <hr>
+
 <h1 id="developerGuide" align="center">Developer Guide</h1>
+
 Developers can run the application locally following these steps: 
 
 1. Install [PostgreSQL](https://www.postgresql.org/) and create a database for your local application:
