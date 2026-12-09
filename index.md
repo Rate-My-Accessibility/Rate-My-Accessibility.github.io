@@ -9,8 +9,6 @@
   <li><a href="#contactUs">Contact Us</a></li>
 </ul>
 
-
-
 <h1 id ="overview" align="center">Overview</h1>
 
 Accessibility is an important part of creating an inclusive and welcoming environment for everyone at the University of Hawaiʻi campuses. Features such as elevators, wheelchair ramps, accessible parking spaces, and pathways help students, faculty, and visitors navigate campus safely and comfortably. However, not all accessibility features are easy to locate, and their conditions may vary across campus. Some may be difficult to use, poorly maintained, or not widely known, making it challenging for individuals to find accessible routes and facilities.
@@ -23,7 +21,7 @@ In summary, Rate My Accessibility is an application that allows users to:
   <li>Browse reviews of accessibility features across the UH Manoa Campus.</li>
   <li>Add a personal review on one or more accessibility feature.</li>
 </ul>
-
+<hr>
 
 <h1 id="userGuide" align="center">User Guide</h1>
 
@@ -110,13 +108,44 @@ User feedback is gladly appreciated! You can fill out a survey linked below for 
 <h1 id="developerGuide" align="center">Developer Guide</h1>
 Developers can run the application locally following these steps: 
 
-First, install [npm](https://www.npmjs.com/) to download and install the needed Javascript code packages and dependencies. 
+1. Install [PostgreSQL](https://www.postgresql.org/) and create a database for your local application:
 
-```js
+```
+$ createdb nextjs-application-template
+```
+
+2. Clone the Rate My Accessibility repository template
+
+```
+$ git clone https://github.com/Rate-My-Accessibility/Rate-My-Accessibility-Application.git
+```
+
+3. Install Javascript code packages and dependencies using [npm](https://www.npmjs.com/) 
+
+```
 $ npm install
 ```
 
-Second, create a .env file, which should contain:
+4. Create a local .env file by renaming the sample.env to .env and updating the DATABASE_URL to match your PostgreSQL setup.
+
+5. Run the database migrations with:
+```
+npx prisma migrate dev
+```
+6. Generate the Prisma client using:
+```
+npx prisma generate
+```
+7. Seed the database:
+```
+npm run seed
+```
+8. Finally, start the development server:
+```
+npm run dev
+```
+
+If all goes according to plan, the app will be running locally at: http://localhost:3000
 
 
 
@@ -149,15 +178,7 @@ The team contract ensures than everyone does their fair share of work throughout
 
 Custom domain at [uhm-rma.com](https://www.uhm-rma.com)
 
-
-
-
-
-
-<hr>
-<h1 id="contactUs" align="center">Contact Us</h1>
-<hr>
-<h1 align="center">Milestones</h1>
+<h3>Milestones</h3>
 
 [Milestone 1 Project Page](https://github.com/orgs/Rate-My-Accessibility/projects/1)
 
@@ -167,15 +188,13 @@ Custom domain at [uhm-rma.com](https://www.uhm-rma.com)
 
 [![Rate My Accessibility CI](https://github.com/Rate-My-Accessibility/Rate-My-Accessibility-Application/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Rate-My-Accessibility/Rate-My-Accessibility-Application/actions/workflows/ci.yml)
 
-<h1 align="center">Contact Us</h1>
 
-Mace Mori (mmori6@hawaii.edu)
-
-Donovan Tapper (tapperd@hawaii.edu)
-
-Maximo Vicente (maximovi@hawaii.edu) 
-
-Ian Kubo (iank9@hawaii.edu)
-
-Nathan Leung (nathankl@hawaii.edu) 
-
+<h1 id="contactUs" align="center">Contact Us</h1>
+If you have any questions or concerns regarding the Rate My Accessibility application, please reach out to any one of the team members:
+<ul>
+  <li>Mace Mori (mmori6@hawaii.edu)</li>
+  <li>Donovan Tapper (tapperd@hawaii.edu)</li>
+  <li>Maximo Vicente (maximovi@hawaii.edu) </li>
+  <li>Ian Kubo (iank9@hawaii.edu)</li>
+  <li>Nathan Leung (nathankl@hawaii.edu) </li>
+</ul>
