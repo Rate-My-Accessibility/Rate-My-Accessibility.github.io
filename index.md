@@ -32,7 +32,7 @@ Here's a quick introduction to the various pages you'll see on the website and h
 <h3>Landing Page:</h3>
 Upon opening the webpage, the user will be met with a landing page that currently looks like this:
 
-<img src="docs/landingPageM2.png">
+<img src="docs/M3LandingPage.png">
 <img src="docs/uhm-rma-landing2.png">
 
 A dedicated navigation bar includes links to an About Us and Contact Us page, a Browse Reviews link that provides non-signed-in and/or unregistered users to freely browse reviews on different accessibility features, and a dedicated sign-in and sign-up button. 
@@ -63,17 +63,17 @@ You will be able to change your password after initial account creation:
 
 On the browse reviews page, the user is able to browse all accessibility features on the current list page to view their AccessScore values, see representative images, and open their individual pages to add personal reviews. The page includes a filtering component that filters accessibility features by location and type. 
 
-<img src="docs/accessFeaturesPageM2.png">
+<img src="docs/M3FeaturesPage.png">
 
 <h3>About Us Page:</h3>
 The About Us page explains our team's mission, motivation, and future plans: 
 
-<img src="docs/aboutUsPageM2.png">
+<img src="docs/M3AboutUsPage.png">
 
 <h3>Contact Us Page:</h3>
 The Contact Us page will give the user a way to contact the current administrators of the website:
 
-<img src="docs/contactUsPageM2.png">
+<img src="docs/M3ContactUsPage.png">
 
 <h3>Map Page</h3>
 
