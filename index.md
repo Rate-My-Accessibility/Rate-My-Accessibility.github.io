@@ -15,6 +15,8 @@ Accessibility is an important part of creating an inclusive and welcoming enviro
 
 Our project aims to address these issues by creating an interactive accessibility rating map that allows students and other campus members to locate, review, and rate accessibility features throughout the UH campuses. By sharing their experiences, users can help others identify reliable accessibility options while also highlighting areas that need improvement. Through community participation, this map will provide useful information about campus accessibility and encourage improvements that make UH campuses more accessible and inclusive for everyone.
 
+Unlike traditional campus maps, Rate My Accessibility provides community-driven information about the quality, condition, and usability of accessibility features rather than simply displaying their locations. Through its interactive map, AccessScore rating system, feature-specific reviews, and user-submitted photographs, the application provides a more comprehensive understanding of campus accessibility based on the experiences of actual campus users.
+
 In summary, Rate My Accessibility is an application that allows users to: 
 <ul>
   <li>Register an account using a verified UH System email address.</li>
@@ -101,7 +103,24 @@ You can suggest a new accessibility feature, and it can be reviewed by an admin:
 
 <h1 id ="communityFeedback" align="center">Community Feedback</h1>
 
-User feedback is gladly appreciated! You can fill out a survey linked below for any comments or suggestions and general performance questions. Furthermore, our contact page on the application itself has an email address if you want to contact us directly. 
+During the development of Rate My Accessibility, our team collected feedback from campus users through user testing and an online survey.
+
+<h3>Positive Feedback</h3>
+
+[Summarize positive feedback received from users.]
+
+<h3>Suggestions for Improvement</h3>
+
+[Describe suggestions and issues identified by users.]
+
+<h3>Changes Based on Feedback</h3>
+
+[Explain how the development team addressed
+the feedback received.]
+
+<h3>Feedback Survey</h3>
+
+User feedback is gladly appreciated and helps us immensely! You can fill out a survey linked below for any comments or suggestions and general performance questions. Furthermore, our contact page on the application itself has an email address if you want to contact us directly. 
 [Rate My Accessibility Survey](https://forms.gle/L2ZAySJ9PkaoMnmc7) 
 
 <hr>
@@ -118,6 +137,8 @@ $ createdb nextjs-application-template
 
 ```
 $ git clone https://github.com/Rate-My-Accessibility/Rate-My-Accessibility-Application.git
+
+$ cd Rate-My-Accessibility-Application
 ```
 
 3. Install Javascript code packages and dependencies using [npm](https://www.npmjs.com/) 
@@ -147,17 +168,49 @@ $ npm run dev
 
 If all goes according to plan, the app will be running locally at: http://localhost:3000
 
+<h3>Deploying the Application</h3>
+
+Rate My Accessibility is deployed using Vercel.
+To deploy your own instance of the application,
+follow these steps:
+
+1. Create an account on Vercel.
+2. Import the Rate My Accessibility GitHub repository.
+3. Configure a production PostgreSQL database.
+4. Add the required environment variables in the
+   Vercel project settings.
+5. Configure the email verification and image
+   storage services.
+6. Apply the production database migrations using
+   `npx prisma migrate deploy`.
+7. Generate the Prisma client as part of the
+   installation or build process.
+8. Deploy the application through Vercel.
+9. Configure a custom domain if desired.
+10. Verify that authentication, email verification,
+    image uploads, and database operations work
+    correctly in production.
+
 <hr>
 
 <h1 id="developmentHistory" align="center">Development History</h1>
 
 Throughout development, our team created milestones for each development phase in order for us follow through on tasks and create a streamlined project. 
 
-<h3>Milestones</h3>
+<h3>Milestone 1</h3>
+During Milestone 1, our team focused on establishing the foundation of the Rate My Accessibility application. This included setting up the GitHub organization, configuring the initial Next.js application, establishing the database structure, and creating the initial user interface. Our team also identified the primary accessibility features and functionality that would be implemented throughout the project.
 
 [Milestone 1 Project Page](https://github.com/orgs/Rate-My-Accessibility/projects/1)
 
+<h3>Milestone 2</h3>
+
+For Milestone 2, our team focused on implementing the application's primary functionality. Development efforts included the interactive accessibility map, accessibility feature listings, user authentication, and the review and rating system. Our team also worked on improving navigation and the overall appearance of the application to provide a more intuitive user experience.
+
 [Milestone 2 Project Page](https://github.com/orgs/Rate-My-Accessibility/projects/3/views/1)
+
+<h3>Milestone 3</h3>
+
+Finally, for Milestone 3, our team focused on refining the application and preparing it for public use. Improvements included enhanced map filtering, improvements to the user interface, account verification, accessibility feature suggestions, and responsive design. Our team also focused on resolving bugs, testing application functionality, improving documentation, and finalizing the production deployment through Vercel.
 
 [Milestone 3 Project Page](https://github.com/orgs/Rate-My-Accessibility/projects/5/views/1)
 
