@@ -1,10 +1,7 @@
-<h1>Table of Contents</h1>
+<h1 align="center">Table of Contents</h1>
 
 <ul>
   <li><a href="#overview">Overview</a></li>
-  <li><a href="#projectLinks">Project Links</a></li>
-  <li><a href="#teamContract">Team Contract</a></li>
-  <li><a href="#deployment">Deployment</a></li>
   <li><a href="#userGuide">User Guide</a></li>
   <li><a href="#communityFeedback">Community Feedback</a></li>
   <li><a href="#developerGuide">Developer Guide</a></li>
@@ -23,47 +20,16 @@ Our project aims to address these issues by creating an interactive accessibilit
 In summary, Rate My Accessibility is an application that allows users to: 
 <ul>
   <li>Register an account using a verified UH System email address.</li>
-  <li>Browse other user reviews of accessibility features across the UH Manoa Campus.</li>
-  <li>Add a personal review on one or more accessibility features.</li>
+  <li>Browse reviews of accessibility features across the UH Manoa Campus.</li>
+  <li>Add a personal review on one or more accessibility feature.</li>
 </ul>
 
-<hr>
-
-<h1 id="projectLinks" align="center">Project Links</h1>
-
-Here are our current project links to the repository and various documentation:
-
-  [Github Organization](https://github.com/Rate-My-Accessibility) 
-  
-  [App Repository](https://github.com/Rate-My-Accessibility/Rate-My-Accessibility) 
-  
-  [Documentation Repository](https://github.com/Rate-My-Accessibility/Rate-My-Accessibility.github.io) 
-  
-  [Documentation Site (this page)](https://rate-my-accessibility.github.io) 
-
-<hr>
-
-<h1 id="teamContract" align="center">Team Contract</h1>
-
-The team contract ensures than everyone does their fair share of work throughout the project.
-
-[Our signed team contract](https://docs.google.com/document/d/1PwLfdrM0iN4LY57Lhffm3X8wBJvDrR92dHVqINEadZ0/edit?usp=sharing).
-
-<hr>
-
-<h1 id="deployment"align="center">Deployment</h1>
-
-[Vercel Deployment](https://rate-my-accessibility-application.vercel.app)
-
-Custom domain at [uhm-rma.com](https://www.uhm-rma.com)
-
-<hr>
 
 <h1 id="userGuide" align="center">User Guide</h1>
 
 Here's a quick introduction to the various pages you'll see on the website and how to get started with using the Rate My Accessibility application.
 
-<h3>Landing Page</h3>
+<h3>Landing Page:</h3>
 Upon opening the webpage, the user will be met with a landing page that currently looks like this:
 
 <img src="docs/landingPageM2.png">
@@ -75,14 +41,15 @@ As the user scrolls through the landing page, there is a carousel that briefly e
 
 The footer allows the user to navigate the privacy, terms and conditions, and accessibility pages. 
 
-Users are only allowed to view the campus map and create a personal review if they have registered an account using a verified UH email.
+Users are only allowed to view the campus map and create a personal review if they have registered an account using a verified UH System email.
 
-
-<h3>Account Creation Process (Sign-in/Sign-up Pages)</h3>
+<h3>Account Creation Process (Sign-in/Sign-up Pages):</h3>
 
 <img src="docs/signUpPageM2.png">
 
-<strong>Register Page: </strong>Upon signing up with a verified school email and appropriate password at least 6 characters long, you will be prompted to also input a verification code that you will receive via email in roughly 5 seconds. This finalizes the account creation process. Password accessibility includes an eye icon that allows the user to view what they have entered in the password textbox. 
+Upon signing up with a verified school email and appropriate password at least 6 characters long, you will be prompted to also input a verification code that the user will receive via email in roughly 5 seconds. This finalizes the account creation process. 
+
+Password accessibility includes an "eye" icon that allows the user to view what they have entered in the password textbox. 
 Here is what the verification code email looks like:
 
 <img src="docs/uhm-rma_verificationEmailExample.png">
@@ -92,30 +59,36 @@ You will be able to change your password after initial account creation:
 <img src="docs/changePasswordPageM2.png">
 <img src="docs/forgotPasswordPageM2.png">
 
-<h3>Index Pages (Browse Reviews)</h3>
+<h3>Index Pages (Browse Reviews):</h3>
 
 On the browse reviews page, the user is able to browse all accessibility features on the current list page to view their AccessScore values, see representative images, and open their individual pages to add personal reviews. The page includes a filtering component that filters accessibility features by location and type. 
 
 <img src="docs/accessFeaturesPageM2.png">
 
-An example of a About Us page that explains why our team's mission, motivation, and future plans: 
+<h3>About Us Page:</h3>
+The About Us page explains our team's mission, motivation, and future plans: 
 
 <img src="docs/aboutUsPageM2.png">
 
-An example of a Contact Us page that will give the user a way to contact the current administrators of the website:
+<h3>Contact Us Page:</h3>
+The Contact Us page will give the user a way to contact the current administrators of the website:
 
 <img src="docs/contactUsPageM2.png">
 
 <h3>Map Page</h3>
 
-The dedicated accessibility map allows users to search directly for a accessibility feature and add a review. By selecting a location icon on the map, a sidebar will appear, providing the necessary guidance to interact with the review component.
+The dedicated accessibility map allows users to search directly for a accessibility feature and add a review. By selecting a location icon on the map, a sidebar will appear, providing the necessary guidance to interact with the review component and create a review. A features sidebar on the right-hand side of the map page allows the user to filter accessibility features by keyword, location, and type. 
 
 <img src="docs/uhm-rma-mapExample.png">
 
+<h3>Add Review</h3>
 This is an example of what the add Review form will look like:
 
 <img src="docs/uhm-rma-addReviewExample.png">
 
+The Add Review pill contains several factors such as cleanliness and speed of feature that the user can rate (from 1-10) on. Furthermore, the user can also upload an image to show the current status of the feature.
+
+<h3>Browse Reviews</h3>
 You can also browse all your reviews:
 
 <img src="docs/listReviews.png">
@@ -150,6 +123,37 @@ Second, create a .env file, which should contain:
 
 <hr>
 <h1 id="developmentHistory" align="center">Development History</h1>
+
+<h3>Project Links</h3>
+
+Here are our current project links to the repository and various documentation:
+
+  [Github Organization](https://github.com/Rate-My-Accessibility) 
+  
+  [App Repository](https://github.com/Rate-My-Accessibility/Rate-My-Accessibility) 
+  
+  [Documentation Repository](https://github.com/Rate-My-Accessibility/Rate-My-Accessibility.github.io) 
+  
+  [Documentation Site (this page)](https://rate-my-accessibility.github.io) 
+
+
+<h3>Team Contract</h3>
+
+The team contract ensures than everyone does their fair share of work throughout the project.
+
+[Our signed team contract](https://docs.google.com/document/d/1PwLfdrM0iN4LY57Lhffm3X8wBJvDrR92dHVqINEadZ0/edit?usp=sharing).
+
+<h3>Deployment</h3>
+
+[Vercel Deployment](https://rate-my-accessibility-application.vercel.app)
+
+Custom domain at [uhm-rma.com](https://www.uhm-rma.com)
+
+
+
+
+
+
 <hr>
 <h1 id="contactUs" align="center">Contact Us</h1>
 <hr>
