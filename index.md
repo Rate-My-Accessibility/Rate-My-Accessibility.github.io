@@ -32,7 +32,7 @@ Here's a quick introduction to the various pages you'll see on the website and h
 <h3>Landing Page:</h3>
 Upon opening the webpage, the user will be met with a landing page that currently looks like this:
 
-<img src="docs/M3LandingPage.png">
+<img src="docs/M3-1_LandingPage.png">
 <img src="docs/uhm-rma-landing2.png">
 
 A dedicated navigation bar includes links to an About Us and Contact Us page, a Browse Reviews link that provides non-signed-in and/or unregistered users to freely browse reviews on different accessibility features, and a dedicated sign-in and sign-up button. 
