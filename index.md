@@ -79,25 +79,25 @@ The Contact Us page will give the user a way to contact the current administrato
 
 The dedicated accessibility map allows users to search directly for a accessibility feature and add a review. By selecting a location icon on the map, a sidebar will appear, providing the necessary guidance to interact with the review component and create a review. A features sidebar on the right-hand side of the map page allows the user to filter accessibility features by keyword, location, and type. 
 
-<img src="docs/uhm-rma-mapExample.png">
+<img src="docs/M3CampusMapPage.png">
 
 <h3>Add Review</h3>
 This is an example of what the add Review form will look like:
 
-<img src="docs/uhm-rma-addReviewExample.png">
+<img src="docs/M3AddReview.png">
 
 The Add Review pill contains several factors such as cleanliness and speed of feature that the user can rate (from 1-10) on. Furthermore, the user can also upload an image to show the current status of the feature.
 
 <h3>Browse Reviews</h3>
 You can also browse all your reviews:
 
-<img src="docs/listReviews.png">
+<img src="docs/M3YourReviewsPage.png">
 
 <h3>Adding Suggestions Page</h3>
 
 You can suggest a new accessibility feature, and it can be reviewed by an admin:
 
-<img src="docs/AddSuggestionPageExample.png">
+<img src="docs/M3SuggestFeaturePage.png">
 
 <hr>
 
