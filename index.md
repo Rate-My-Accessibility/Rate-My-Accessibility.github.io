@@ -93,7 +93,7 @@ You can also browse all your reviews:
 
 <img src="docs/M3YourReviewsPage.png">
 
-<h3>Adding Suggestions Page</h3>
+<h3>Suggest a Feature Page</h3>
 
 You can suggest a new accessibility feature, and it can be reviewed by an admin:
 
