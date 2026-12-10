@@ -45,7 +45,7 @@ Users are only allowed to view the campus map and create a personal review if th
 
 <h3>Account Creation Process (Sign-in/Sign-up Pages):</h3>
 
-<img src="docs/signUpPageM2.png">
+<img width="400" length="flex" src="docs/M3-1_SignUpPage.png">
 
 Upon signing up with a verified school email and appropriate password at least 6 characters long, you will be prompted to also input a verification code that the user will receive via email in roughly 5 seconds. This finalizes the account creation process. 
 
@@ -56,8 +56,8 @@ Here is what the verification code email looks like:
 
 You will be able to change your password after initial account creation:
 
-<img src="docs/changePasswordPageM2.png">
-<img src="docs/forgotPasswordPageM2.png">
+<img src="docs/M3-1_ForgotPassword.png">
+<img src="docs/M3-1_ChangePassword.png">
 
 <h3>Index Pages (Browse Reviews):</h3>
 
