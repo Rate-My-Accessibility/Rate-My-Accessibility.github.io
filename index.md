@@ -215,7 +215,9 @@ Finally, for Milestone 3, our team focused on refining the application and prepa
 
 [Milestone 3 Project Page](https://github.com/orgs/Rate-My-Accessibility/projects/5/views/1)
 
+
 [![Rate My Accessibility CI](https://github.com/Rate-My-Accessibility/Rate-My-Accessibility-Application/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Rate-My-Accessibility/Rate-My-Accessibility-Application/actions/workflows/ci.yml)
+
 
 <h3>Project Links</h3>
 
@@ -239,8 +241,6 @@ The team contract ensures than everyone does their fair share of work throughout
 <h3>Deployment</h3>
 
 [Vercel Deployment](https://rate-my-accessibility-application.vercel.app)
-
-Custom domain at [uhm-rma.com](https://www.uhm-rma.com)
 
 
 <h1 id="contactUs" align="center">Contact Us</h1>
